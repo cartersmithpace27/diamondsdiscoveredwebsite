@@ -143,7 +143,9 @@ label.f input,label.f select,label.f textarea{font:inherit;font-size:17px;font-w
 button{background:var(--navy);color:#fff;border:0;border-radius:8px;padding:18px;font:inherit;font-weight:800;font-size:18px;letter-spacing:.06em;text-transform:uppercase;cursor:pointer}
 button[disabled]{opacity:.6}
 .hp{position:absolute;left:-9999px}
-#org[hidden]{display:none}
+#org[hidden],#school[hidden]{display:none}
+.opts3{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.opts3 .opt{padding:12px 8px;font-size:15px;gap:7px;min-width:0}
 .done{display:none;text-align:center;padding:10px 0}
 .done h3{font-size:24px;font-weight:800;margin-bottom:8px}
 .done p{font-size:17px}
@@ -289,6 +291,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <label class="f">Phone (optional)<input type="tel" name="phone" autocomplete="tel"></label>
           </div>
           <fieldset>
+            <legend>Are you a student or teacher?</legend>
+            <div class="opts opts3">
+              <label class="opt"><input type="radio" name="role" value="Student" required> Student</label>
+              <label class="opt"><input type="radio" name="role" value="Teacher"> Teacher</label>
+              <label class="opt"><input type="radio" name="role" value="Neither"> Neither</label>
+            </div>
+          </fieldset>
+          <label class="f" id="school" hidden>School<input type="text" name="school" autocomplete="organization"></label>
+          <fieldset>
             <legend>Are you attending as media?</legend>
             <div class="opts">
               <label class="opt"><input type="radio" name="media" value="No" required> No</label>
@@ -335,6 +346,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <script>
 (function(){
   var card=document.querySelector('.reg'),f=card.querySelector('form'),org=document.getElementById('org');
+  var sch=document.getElementById('school');
+  f.querySelectorAll('input[name="role"]').forEach(function(r){r.addEventListener('change',function(){var v=f.querySelector('input[name="role"]:checked').value;sch.hidden=v==='Neither';sch.querySelector('input').required=v!=='Neither';});});
   f.querySelectorAll('input[name="media"]').forEach(function(r){r.addEventListener('change',function(){org.hidden=f.querySelector('input[name="media"]:checked').value!=='Yes';});});
   f.addEventListener('submit',function(e){
     e.preventDefault();
