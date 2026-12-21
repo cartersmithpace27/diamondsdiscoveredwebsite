@@ -5,6 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Panelist Invitation for Terence Moore | The Other Boys of Summer at Pace Academy</title>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,700&amp;family=Courier+Prime:wght@700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/menu.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/figtree@5/index.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/figtree@5/wght-italic.css">
 <style>
@@ -63,7 +67,7 @@ button{background:var(--navy);color:#fff;border:0;border-radius:8px;padding:18px
   .top{padding:14px 48px}
   .top img{height:64px}
   .top .pres{font-size:16px}
-  .hero{aspect-ratio:auto;height:clamp(260px,calc(100vh - 440px),520px)}
+  .hero{aspect-ratio:auto;height:clamp(240px,calc(100vh - 490px),520px)}
   .band{font-size:22px;padding:13px}
   .intro{padding:26px 48px 26px}
   .badge{font-size:18px;padding:11px 18px}
@@ -79,7 +83,20 @@ button{background:var(--navy);color:#fff;border:0;border-radius:8px;padding:18px
 }
 </style>
 </head>
-<body>
+<body data-no-sticky>
+<nav class="site-menu" aria-label="Main menu">
+  <a class="site-menu__brand" href="/">Diamonds Discovered.</a>
+  <button class="site-menu__toggle" aria-label="Open menu" aria-expanded="false"><span class="site-menu__toggle-label">Menu</span><span class="site-menu__toggle-icon" aria-hidden="true">&#9776;</span></button>
+  <div class="site-menu__links">
+    <a href="/">Home</a>
+    <a href="/baseball-and-integration-expedition">The Expedition</a>
+    <a href="/baseball-and-integration-expedition-route-map">Interactive Map</a>
+    <a href="/about-carter-smith">About Carter</a>
+    <a href="/congressional-award-gold-medal">Congressional Award</a>
+    <a href="/faq">FAQ</a>
+    <a href="/contact.html">Contact</a>
+  </div>
+</nav>
 <div class="wrap">
   <div class="top">
     <img src="/pace-logo-white.png" alt="Pace Academy">
@@ -161,5 +178,6 @@ function u(){var r=f.querySelector('input[name="response"]:checked');var show=!r
 m.querySelectorAll('input').forEach(function(i){i.required=show;if(!show)i.checked=false;});}
 f.querySelectorAll('input[name="response"]').forEach(function(i){i.addEventListener('change',u);});u();})();
 </script>
+<script src="/menu.js"></script>
 </body>
 </html>
