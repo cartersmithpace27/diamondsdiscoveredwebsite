@@ -31,3 +31,7 @@
 # Draft homepage was never meant to be public
 /home-draft.html  /  301
 /home-draft  /  301
+
+# Panelist invite pages (unlisted, noindex)
+/invite/terence-moore  /invite-terence-moore.html  200
+/invite-terence-moore.html  /invite/terence-moore  301
