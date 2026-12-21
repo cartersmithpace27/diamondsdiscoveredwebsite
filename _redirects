@@ -35,3 +35,6 @@
 # Panelist invite pages (unlisted, noindex)
 /invite/terence-moore  /invite-terence-moore.html  200
 /invite-terence-moore.html  /invite/terence-moore  301
+
+# Screening registration thank-you page (unlisted, noindex)
+/other-boys-of-summer-registered  /other-boys-of-summer-registered.html  200
